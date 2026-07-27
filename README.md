@@ -31,6 +31,10 @@ My long term setup, now installed, uses 2 managed switches. A 16-port TL-SG116E 
 
 I noted several times at power up the RF Unit speed was 100 instead of 1000 as normal.  Separate issue, a Pi 3B cannot handle the ATV data rate.  The Pi 5 does fine, likely a Pi4B will be OK.     
 
+Here is a chassis project nearing completion from Bob KI2L.  The Pi decoder in the lower right outputs 3 line BCD and PTT to the 8 channel demux board (from my 905/705/970 USB decoder project) controlling antennas and and amps for his setup.
+
+<img width="2017" height="1513" alt="image" src="https://github.com/user-attachments/assets/18add2e4-6112-47bd-9a89-7f42d86ab2fa" />
+
 Here is the setup in my outdoor cabinet about 100 cable feet away.   The RF Unit is another 50 cable feet away from the cabinet on a rotating mast with a 600-6000MHz dish.  All 3 RF Unit connectors feed into a coax switch then to the dish.  I am only RX on 144 and 432.  Have other radios with power covering those bands, as I do 1296 but none of them rotate due to HOA restrictions and trees.
 
 ![20250227_155205](https://github.com/user-attachments/assets/dd922517-a93b-45ec-8764-4ff197c8f9e4)
